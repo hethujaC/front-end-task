@@ -1,4 +1,4 @@
-import HeroIcon from "../assets/Hero image.png";
+import HeroIcon from "../assets/Hero Image.png";
 
 export default function Hero() {
   return (
