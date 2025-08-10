@@ -8,7 +8,7 @@ export default function Navbar() {
   const toggleNav = () => setNavOpen(!navOpen);
 
   return (
-    <nav className="bg-[#4b27ee] text-white">
+    <nav className="bg-violet-700 text-white">
       <div className="max-w-7xl mx-auto flex justify-between items-center px-4 py-4">
         <img src={LogoIcon} alt="" className="" />
 
